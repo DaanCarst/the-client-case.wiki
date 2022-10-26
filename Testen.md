@@ -1,0 +1,5 @@
+# Testen 
+
+Op elke vrijdag (behalve de laatste week) Hebben sommige eerste jaars, tweede jaars en docenten feedback gegeven op de code die ik heb geschreven en de designs die ik heb gemaakt. Hieruit kwam vooral dat ik nogsteeds de fout maak dat ik erg veel div's gebruik en die misschien beter zou kunnen vervangen met een section, nav, header, footer etc. Ook heb ik hier feedback gekregen op het design wat ik heb gemaakt, daar was de conclusie eigenlijk van dat het best wel saai was en dat er niet veel kleur was. Dit heb ik opgelost door te kijken naar het brand book dat ons aan het begin is aangeleverd, hierin viel me op dat er erg veel gekleurde blops in terug kwamen die ik uiteindelijk ook terug heb laten komen in mijn website die ik evan heb gemaakt.
+
+Link: [daancarst.github.io/the-client-case/](https://daancarst.github.io/the-client-case/)
